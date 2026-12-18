@@ -1,0 +1,12 @@
+{
+    "keys":  [
+                 {
+                     "kid":  "healthtracker-entira-1",
+                     "n":  "x3ss1RmPycqBkt7dySCGssAGLqltUlBSmQV2WXf9iyey7zKWuDnnxXOvqCzr6Y6agN73OFoPC1kMW9QoVFhf0Dx61T605aav3pnqyYmxfRZ9aHNfSq2Ei8comaVU4p8UuNGfB3N-_LpfsYVp9ZzKO6c55epPZwcNmBKJLKSkPhtvjbZVvZJtL4kz9hrMvyL5Z4xMQZfDsTRBMeu94tW-gTSe31y8-qppdsVPccLToXQbsqm9nn1wz5SIRxbk_GPBXRWUsEx9G6W5jwcpgDepIHvww3VUDTLnfgDyerdqKH0OXqliIu0uAWCqkyQQkp5dFXfaO6CgwRZTnuEBGMQNGQ",
+                     "alg":  "RS384",
+                     "e":  "AQAB",
+                     "kty":  "RSA",
+                     "use":  "sig"
+                 }
+             ]
+}
